@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Saksham Singh
-- 📖 Studying Civil Engineering at MNNIT Allahabad
+- 📖 Civil Engineer | MNNIT | Concept Dash
 - 📫 How to reach me - Connect with me on LinkedIn www.linkedin.com/in/saksham-singh-8b61b6214
 
 <!---
